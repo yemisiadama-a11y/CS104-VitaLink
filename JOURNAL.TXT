@@ -1,0 +1,8 @@
+Patient:Biblo Baggins
+DOB: 2890-09-02
+MRN:123456
+Medication: Herbal tea as needed for relaxation
+Reason for visit: Routine check-up before next adventure
+Vitals: BP 118/76, HR 68 bpm, Temp 98.4
+Assessment: Excellent health for a hobbit of his age
+Plain: Maintain balanced diet, regular walks, and minimal dragon exposure..
